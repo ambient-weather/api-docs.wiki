@@ -1,4 +1,6 @@
-This page lists all the parameters that a device might send. Note: Not all devices send all the parameters.
+## Device Parameters
+
+This lists all the parameters that a device might send. Note: Not all devices send all the parameters.
 
 * winddir - instantaneous wind direction, 0-360º
 * windspeedmph - instantaneous wind speed, mph
