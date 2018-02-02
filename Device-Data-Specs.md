@@ -30,6 +30,9 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * solarradiation - Solar Radiation, W/m^2
 * co2 - CO2 Meter, ppm
 * relay1...relay10 - Relay 1...10, 0 or 1
+* lastRain - Last time hourlyrainin > 0, date (calculated on server)
+* dewPoint - Dew Point, ºF (calculated on server)
+* feelsLike - if < 50ºF => Wind Chill, if > 68ºF => Heat Index  (calculated on server)
 
 ## Data Timing
 
