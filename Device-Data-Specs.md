@@ -35,4 +35,4 @@ This lists all the parameters that a device might send. Note: Not all devices se
 
 The devices returned from the `/devices` endpoint contain a `lastData` parameter that contains the most up-to-date data we have for the device. Most devices update every minute, some update less frequently.  The timestamps are rounded to the nearest minute.
 
-Queries for past data using the `/devices/:macAddress` endpoint are returned in 5 minute or 30 minute increments. There can be up to a 10 minute delay before the most recent data becomes available. If you need up-to-the-minute data please user the `/devices` endpoint *forthcoming* realtime API. 
+Queries for past data using the `/devices/:macAddress` endpoint are returned in 5 minute or 30 minute increments. There can be up to a 10 minute delay before the most recent data becomes available. If you need up-to-the-minute data please user the `/devices` endpoint or *forthcoming* realtime API. 
