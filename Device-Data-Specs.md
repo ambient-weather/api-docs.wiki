@@ -1,0 +1,30 @@
+This page lists all the parameters that a device might send. Note: Not all devices send all the parameters.
+
+* winddir - instantaneous wind direction, 0-360º
+* windspeedmph - instantaneous wind speed, mph
+* windgustmph - max wind speed in the last 10 minutes, mph
+* windgustdir - Wind direction at which the wind gust occurred, 0-360º
+* windspdmph_avg2m - Average wind speed, 2 minute average, mph
+* winddir_avg2m - Average wind direction, 2 minute average, mph
+* windspdmph_avg10m - Average wind speed, 10 minute average, mph
+* winddir_avg10m - Average wind direction, 10 minute average, 0-360º
+* humidity - Outdoor Humidity, 0-100%
+* humidity1...humidity10 - humidity 1...10, 0-100%
+* humidityin - Indoor Humidity, 0-100%
+* tempf - Outdoor Temperature, ºF
+* temp2f...temp10f - Temperature 2...10, ºF
+* tempinf - Indoor Temperature, ºF
+* hourlyrainin - Hourly Rain, in
+* dailyrainin - Daily Rain, in
+* 24hourrainin - 24 Hour Rain, in
+* weeklyrainin - Weekly Rain, in
+* monthlyrainin - Monthly Rain, in
+* yearlyrainin - Yearly Rain, in
+* eventrainin - Event Rain, in
+* totalrain - Total Rain, in
+* baromrelin - Relative Pressure, inHg
+* baromabsin - Absolute Pressure, inHg
+* uv - Ultra-Violet Radiation Index
+* solarradiation - Solar Radiation, W/m^2
+* co2 - CO2 Meter, ppm
+* relay1...relay10 - Relay 1...10, 0 or 1
