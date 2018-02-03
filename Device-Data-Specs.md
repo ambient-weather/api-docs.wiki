@@ -31,11 +31,11 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * co2 - CO2 Meter, ppm
 * relay1...relay10 - Relay 1...10, 0 or 1
 * dateutc - Date, int (milliseconds from 01-01-1970, rounded to nearest minute on server)
-* Server Calulated Fields:
-* lastRain - Last time hourlyrainin > 0, date (calculated on server)
-* dewPoint - Dew Point, ºF (calculated on server)
-* feelsLike - if < 50ºF => Wind Chill, if > 68ºF => Heat Index  (calculated on server)
-* date - Human Readable Date, string  (calculated on server)
+** Server calculated fields:
+** lastRain - Last time hourlyrainin > 0, date (calculated on server)
+** dewPoint - Dew Point, ºF (calculated on server)
+** feelsLike - if < 50ºF => Wind Chill, if > 68ºF => Heat Index  (calculated on server)
+** date - Human Readable Date, string  (calculated on server)
 
 
 ## Data Timing
