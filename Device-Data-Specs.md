@@ -25,7 +25,7 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * monthlyrainin - Monthly Rain, in
 * yearlyrainin - Yearly Rain, in
 * eventrainin - Event Rain, in
-* totalrainin - Total Rain, in
+* totalrainin - Total Rain, in (since last factory reset)
 * baromrelin - Relative Pressure, inHg
 * baromabsin - Absolute Pressure, inHg
 * uv - Ultra-Violet Radiation Index, integer on all devices *EXCEPT* WS-8478.
