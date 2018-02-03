@@ -26,7 +26,7 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * totalrainin - Total Rain, in
 * baromrelin - Relative Pressure, inHg
 * baromabsin - Absolute Pressure, inHg
-* uv - Ultra-Violet Radiation Index
+* uv - Ultra-Violet Radiation Index, integer on all devices *EXCEPT* WS-8478.
 * solarradiation - Solar Radiation, W/m^2
 * co2 - CO2 Meter, ppm
 * relay1...relay10 - Relay 1...10, 0 or 1
