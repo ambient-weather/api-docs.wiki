@@ -14,8 +14,10 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * humidity1...humidity10 - humidity 1...10, 0-100%
 * humidityin - Indoor Humidity, 0-100%
 * tempf - Outdoor Temperature, ºF
-* temp2f...temp10f - Temperature 2...10, ºF
+* temp1f...temp10f - Temperature 1...10, ºF
 * tempinf - Indoor Temperature, ºF
+* battout - Good/Bad indication, String, 1=Good, 0=Bad
+* batt1...batt10 - Good/Bad indication, String, 1=Good, 0=Bad
 * hourlyrainin - Hourly Rain, in
 * dailyrainin - Daily Rain, in
 * 24hourrainin - 24 Hour Rain, in
