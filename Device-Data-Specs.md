@@ -18,7 +18,7 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * tempinf - Indoor Temperature, ºF
 * battout - Good/Bad indication, String, 1=Good, 0=Bad
 * batt1...batt10 - Good/Bad indication, String, 1=Good, 0=Bad
-* hourlyrainin - Hourly Rain, in
+* hourlyrainin - Hourly Rain Rate, in/hr
 * dailyrainin - Daily Rain, in
 * 24hourrainin - 24 Hour Rain, in
 * weeklyrainin - Weekly Rain, in
