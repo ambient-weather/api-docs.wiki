@@ -5,6 +5,7 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * winddir - instantaneous wind direction, 0-360º
 * windspeedmph - instantaneous wind speed, mph
 * windgustmph - max wind speed in the last 10 minutes, mph
+* maxdailygust - Maximum wind speed in last day, mph
 * windgustdir - Wind direction at which the wind gust occurred, 0-360º
 * windspdmph_avg2m - Average wind speed, 2 minute average, mph
 * winddir_avg2m - Average wind direction, 2 minute average, mph
