@@ -16,6 +16,8 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * humidityin - Indoor Humidity, 0-100%
 * tempf - Outdoor Temperature, ºF
 * temp1f...temp10f - Temperature 1...10, ºF
+* soiltemp1f...soiltemp10f - Temperature 1...10, ºF
+* soilhum1...soilhum10 - Temperature 1...10, %
 * tempinf - Indoor Temperature, ºF
 * battout - Good/Bad indication, String, 1=Good, 0=Bad
 * batt1...batt10 - Good/Bad indication, String, 1=Good, 0=Bad
