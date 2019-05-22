@@ -52,3 +52,7 @@ This lists all the parameters that a device might send. Note: Not all devices se
 The devices returned from the `/devices` endpoint contain a `lastData` parameter that contains the most up-to-date data we have for the device. Most devices update every minute, some update less frequently.  The timestamps are rounded to the nearest minute.
 
 Queries for past data using the `/devices/:macAddress` endpoint are returned in 5 minute or 30 minute increments. There can be up to a 10 minute delay before the most recent data becomes available. If you need up-to-the-minute data please use the `/devices` endpoint or *forthcoming* realtime API. 
+
+## Change Log
+5.20.19 - Added tz (Time Zone)
+5.14.19 - Battery Fields changed from String to Integer
