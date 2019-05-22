@@ -19,8 +19,9 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * soiltemp1f...soiltemp10f - Temperature 1...10, ºF
 * soilhum1...soilhum10 - Temperature 1...10, %
 * tempinf - Indoor Temperature, ºF
-* battout - Good/Bad indication, String, 1=Good, 0=Bad
-* batt1...batt10 - Good/Bad indication, String, 1=Good, 0=Bad
+* battout - Good/Bad indication, Int, 1=Good, 0=Bad
+* batt1...batt10 - Good/Bad indication, Int, 1=Good, 0=Bad
+* batt_25 - PM2.5 Air Quality Sensor Battery indication, Good/Bad indication, Int, 1=Good, 0=Bad
 * hourlyrainin - Hourly Rain Rate, in/hr
 * dailyrainin - Daily Rain, in
 * 24hourrainin - 24 Hour Rain, in
@@ -35,6 +36,9 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * solarradiation - Solar Radiation, W/m^2
 * co2 - CO2 Meter, ppm
 * relay1...relay10 - Relay 1...10, 0 or 1
+* pm25 - PM2.5 Air Quality, Int, µg/m^3
+* pm25_24h - PM2.5 Air Quality 24 hour average, Float, µg/m^3
+* tz - IANA Time Zone, String
 * dateutc - Date, int (milliseconds from 01-01-1970, rounded down to nearest minute on server)
 * Server calculated fields:
   * lastRain - Last time hourlyrainin > 0, date (calculated on server)
