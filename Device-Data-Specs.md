@@ -45,6 +45,10 @@ This lists all the parameters that a device might send. Note: Not all devices se
   * dewPoint - Dew Point, ºF (calculated on server)
   * feelsLike - if < 50ºF => Wind Chill, if > 68ºF => Heat Index  (calculated on server)
   * date - Human Readable Date, string  (converted on server from dateutc)
+  * feelsLike1...feelsLike10 - feelsLike for sensors
+  * dewPoint1...dewPoint10 - dewPoint for sensors
+  * feelsLikein - Indoor Feels Like
+  * dewPointin = Indoor dew Point
 
 
 ## Data Timing
@@ -54,5 +58,6 @@ The devices returned from the `/devices` endpoint contain a `lastData` parameter
 Queries for past data using the `/devices/:macAddress` endpoint are returned in 5 minute or 30 minute increments. There can be up to a 10 minute delay before the most recent data becomes available. If you need up-to-the-minute data please use the `/devices` endpoint or *forthcoming* realtime API. 
 
 ## Changelog
+* 8.21.19 - Added feelsLike1-10, dewPoint1-10, feelsLikein, dewPointin
 * 5.20.19 - Added tz (Time Zone)
 * 5.14.19 - Battery Fields changed from String to Integer
