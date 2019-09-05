@@ -36,8 +36,10 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * solarradiation - Solar Radiation, W/m^2
 * co2 - CO2 Meter, ppm
 * relay1...relay10 - Relay 1...10, 0 or 1
-* pm25 - PM2.5 Air Quality, Int, µg/m^3
+* pm25 - PM2.5 Air Quality, Float, µg/m^3
 * pm25_24h - PM2.5 Air Quality 24 hour average, Float, µg/m^3
+* pm25_in - PM2.5 Air Quality, Indoor, Float, µg/m^3
+* pm25_in_24h - PM2.5 Air Quality 24 hour average, Indoor, Float, µg/m^3
 * tz - IANA Time Zone, String
 * dateutc - Date, int (milliseconds from 01-01-1970, rounded down to nearest minute on server)
 * Server calculated fields:
@@ -58,6 +60,7 @@ The devices returned from the `/devices` endpoint contain a `lastData` parameter
 Queries for past data using the `/devices/:macAddress` endpoint are returned in 5 minute or 30 minute increments. There can be up to a 10 minute delay before the most recent data becomes available. If you need up-to-the-minute data please use the `/devices` endpoint or *forthcoming* realtime API. 
 
 ## Changelog
+* 9.4.19 - pm25 Int -> Float. Added pm25_in, pm25_in_24h
 * 8.21.19 - Added feelsLike1-10, dewPoint1-10, feelsLikein, dewPointin
 * 5.20.19 - Added tz (Time Zone)
 * 5.14.19 - Battery Fields changed from String to Integer
