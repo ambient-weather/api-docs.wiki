@@ -60,6 +60,7 @@ The devices returned from the `/devices` endpoint contain a `lastData` parameter
 Queries for past data using the `/devices/:macAddress` endpoint are returned in 5 minute or 30 minute increments. There can be up to a 10 minute delay before the most recent data becomes available. If you need up-to-the-minute data please use the `/devices` endpoint or *forthcoming* realtime API. 
 
 ## Changelog
+* 6.1.20 - weatherbridge users have a flipped battery bit
 * 9.4.19 - pm25 Int -> Float. Added pm25_in, pm25_in_24h
 * 8.21.19 - Added feelsLike1-10, dewPoint1-10, feelsLikein, dewPointin
 * 5.20.19 - Added tz (Time Zone)
