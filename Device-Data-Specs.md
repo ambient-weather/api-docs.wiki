@@ -21,7 +21,7 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * tempinf - Indoor Temperature, ºF
 * battout - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
 * batt1...batt10 - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
-* batt_25 - PM2.5 Air Quality Sensor Battery indication, Good/Bad indication, Int, 1=Good, 0=Bad
+* batt_25 - PM2.5 Air Quality Sensor Battery indication, OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK)
 * hourlyrainin - Hourly Rain Rate, in/hr
 * dailyrainin - Daily Rain, in
 * 24hourrainin - 24 Hour Rain, in
