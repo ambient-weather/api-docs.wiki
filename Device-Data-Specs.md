@@ -20,6 +20,7 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * soilhum1...soilhum10 - Temperature 1...10, %
 * tempinf - Indoor Temperature, ºF
 * battout - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
+* battin - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
 * batt1...batt10 - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
 * batt_25 - PM2.5 Air Quality Sensor Battery indication, OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK)
 * hourlyrainin - Hourly Rain Rate, in/hr
