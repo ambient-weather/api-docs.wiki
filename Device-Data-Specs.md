@@ -26,6 +26,8 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * batt_lightning - Lightning Detector Battery - 1=Low 0=OK
 * batleak1...batleak4 - Leak Detector Battery - 1=Low 0=OK
 * battsm1...battsm4 - Soil Moisture Battery - 1=OK, 0=Low
+* batt_co2 - CO2 battery - 1=OK, 0=Low
+* batt_cellgateway - Cellular Gateway - 1=OK, 0=Low
 * hourlyrainin - Hourly Rain Rate, in/hr
 * dailyrainin - Daily Rain, in
 * 24hourrainin - 24 Hour Rain, in
