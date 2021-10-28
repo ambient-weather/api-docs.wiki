@@ -19,10 +19,13 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * soiltemp1f...soiltemp10f - Temperature 1...10, ºF
 * soilhum1...soilhum10 - Temperature 1...10, %
 * tempinf - Indoor Temperature, ºF
-* battout - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
-* battin - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
+* battout - Outdoor Battery - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
+* battin - Indoor Battery - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
 * batt1...batt10 - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
 * batt_25 - PM2.5 Air Quality Sensor Battery indication, OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK)
+* batt_lightning - Lightning Detector Battery - 1=Low 0=OK
+* batleak1...batleak4 - Leak Detector Battery - 1=Low 0=OK
+* battsm1...battsm4 - Soil Moisture Battery - 1=OK, 0=Low
 * hourlyrainin - Hourly Rain Rate, in/hr
 * dailyrainin - Daily Rain, in
 * 24hourrainin - 24 Hour Rain, in
