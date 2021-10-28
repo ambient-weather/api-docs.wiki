@@ -44,8 +44,12 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * pm25_24h - PM2.5 Air Quality 24 hour average, Float, µg/m^3
 * pm25_in - PM2.5 Air Quality, Indoor, Float, µg/m^3
 * pm25_in_24h - PM2.5 Air Quality 24 hour average, Indoor, Float, µg/m^3
+* lightning_day - Lightning strikes per day, int
+* lightning_hour - Lightning strikes per hour, int
+* lightning_time - Last strike time, Datetime
+* lightning_distance - Distance of last lightning strike, Float, miles
 * tz - IANA Time Zone, String
-* dateutc - Date, int (milliseconds from 01-01-1970, rounded down to nearest minute on server)
+* dateutc - Datetime, int (milliseconds from 01-01-1970, rounded down to nearest minute on server)
 * Server calculated fields:
   * lastRain - Last time hourlyrainin > 0, date (calculated on server)
   * dewPoint - Dew Point, ºF (calculated on server)
@@ -64,6 +68,7 @@ The devices returned from the `/devices` endpoint contain a `lastData` parameter
 Queries for past data using the `/devices/:macAddress` endpoint are returned in 5 minute or 30 minute increments. There can be up to a 10 minute delay before the most recent data becomes available. If you need up-to-the-minute data please use the `/devices` endpoint or *forthcoming* realtime API. 
 
 ## Changelog
+* 10.28.21 - add battery, lightning params
 * 6.1.20 - weatherbridge users have a flipped battery bit
 * 9.4.19 - pm25 Int -> Float. Added pm25_in, pm25_in_24h
 * 8.21.19 - Added feelsLike1-10, dewPoint1-10, feelsLikein, dewPointin
