@@ -18,7 +18,13 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * temp1f...temp10f - Temperature 1...10, ºF
 * soiltemp1f...soiltemp10f - Temperature 1...10, ºF
 * soilhum1...soilhum10 - Temperature 1...10, %
+* leafwetness1...leafwetness8 - Leaf Wetness 1...8, Int, %
+* soiltens1...soiltens4 - Soil Tension 1...4, Float, cb
+* gdd - Growing Degree Days, Int, days
+* etos - Evapotranspiration short, Float, in/day
+* etrs - Evapotranspiration, tall, Float, in/day
 * tempinf - Indoor Temperature, ºF
+* leak1...leak4 - Leak Detection 1...4, 0=OK, 1=LEAK, 2=OFFLINEle
 * battout - Outdoor Battery - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
 * battin - Indoor Battery - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
 * batt1...batt10 - OK/Low indication, Int, 1=OK, 0=Low (*Meteobridge Users* 1=Low, 0=OK) 
@@ -46,6 +52,23 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * pm25_24h - PM2.5 Air Quality 24 hour average, Float, µg/m^3
 * pm25_in - PM2.5 Air Quality, Indoor, Float, µg/m^3
 * pm25_in_24h - PM2.5 Air Quality 24 hour average, Indoor, Float, µg/m^3
+* pm25_in_aqin - PM2.5 Air Quality Sensor indoor, AQIN sensor, Float, µg/m^3
+* pm25_in_24h_aqin - PM2.5 Air Quality Sensor indoor, 24 hour running average, AQIN sensor, Float, µg/m^3
+* pm10_in_aqin - PM10 Air Quality Sensor, Float, µg/m^3
+* pm10_in_24h_aqin - PM10 Air Quality Sensor, 24 hour running average, Float, µg/m^3
+* co2_in_aqin - Indoor CO2 from AQIN, Int, ppm
+* co2_in_24h_aqin - Indoor CO2 from AQIN, 24 hour running average, Int, ppm
+* pm_in_temp_aqin - Indoor PM sensor temperature, Float, ºF
+* pm_in_humidity_aqin - Indoor PM sensor humidity, Int, %
+* aqi_pm25_aqin - AQI derived from PM25, AQIN sensor, Int
+* aqi_pm25_24h_aqin - AQI derived from PM25 Indoor, 24 hour running average, AQIN sensor, Int
+* aqi_pm10_aqin - AQI derived from PM10 Indoor, AQIN sensor, Int
+* aqi_pm10_24h_aqin - AQI derived from PM10 Indoor, 24 hour running average, AQIN sensor, Int
+* aqi_pm25 - AQI derived from PM25, Int
+* aqi_pm25_24h - AQI derived from PM25, 24 hour running average, Int
+* aqi_pm25_in - AQI derived from PM25 IN, Int
+* aqi_pm25_in_24h - AQI derived from PM25 IN, 24 hour running average, Int
+
 * lightning_day - Lightning strikes per day, int
 * lightning_hour - Lightning strikes per hour, int
 * lightning_time - Last strike time, Datetime
