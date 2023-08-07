@@ -64,8 +64,6 @@ This lists all the parameters that a device might send. Note: Not all devices se
 * aqi_pm25_24h_aqin - AQI derived from PM25 Indoor, 24 hour running average, AQIN sensor, Int
 * aqi_pm10_aqin - AQI derived from PM10 Indoor, AQIN sensor, Int
 * aqi_pm10_24h_aqin - AQI derived from PM10 Indoor, 24 hour running average, AQIN sensor, Int
-* aqi_pm25 - AQI derived from PM25, Int
-* aqi_pm25_24h - AQI derived from PM25, 24 hour running average, Int
 * aqi_pm25_in - AQI derived from PM25 IN, Int
 * aqi_pm25_in_24h - AQI derived from PM25 IN, 24 hour running average, Int
 
@@ -93,6 +91,7 @@ The devices returned from the `/devices` endpoint contain a `lastData` parameter
 Queries for past data using the `/devices/:macAddress` endpoint are returned in 5 minute or 30 minute increments. There can be up to a 10 minute delay before the most recent data becomes available. If you need up-to-the-minute data please use the `/devices` endpoint or *forthcoming* realtime API. 
 
 ## Changelog
+* 8.7.23 - remove aqi_pm25 & api_pm25_24h
 * 2.22.23 - added many recent parameters
 * 10.28.21 - add battery, lightning params
 * 6.1.20 - weatherbridge users have a flipped battery bit
